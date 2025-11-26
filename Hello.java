@@ -6,5 +6,9 @@ public class Hello {
         System.out.println("Hello, " + name + "!");
     }
 }
+    public static void experimentalFeature() {
+    System.out.println("This is an experimental feature!");
+}
+
 
 
